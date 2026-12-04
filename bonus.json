@@ -2,56 +2,92 @@
   "version": 1,
   "source": "GTA Boss",
   "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-  "title": "GTA Online Weekly Update – November 26, 2026",
-  "start": "2026-11-26T10:00:00.000Z",
-  "end": "2026-12-03T10:00:00.000Z",
+  "title": "GTA Online Weekly Update – December 3, 2026",
+  "start": "2026-12-02T21:15:40.332Z",
+  "end": "2026-12-09T21:15:40.332Z",
   "sections": [
     {
       "id": "bonus",
       "title": "Bonus GTA$ et RP",
       "items": [
-        "2X All Contact Missions (4X for GTA+ Members, through December 2), including Madrazo's Dispatch Services, Gerald's Last Play, Premium Deluxe Repo Work & Lowriders GTA$ & RP",
-        "3X Community Series GTA$ & RP",
-        "4X Freemode Challenges GTA$ & RP",
-        "3X Stunt Race Series GTA$ & RP"
+        "3X Operation Paper Trail GTA$ & RP",
+        "3X Money Laundering Missions GTA$ & RP",
+        "2X All FIB Files GTA$ & RP",
+        "2X Hunting Pack (Remix) (Featured Series) GTA$ & RP",
+        "2X Community Combat Series GTA$ & RP"
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Défi hebdomadaire",
+      "items": [
+        "Complete five FIB Files to get GTA$100,000"
+      ]
+    },
+    {
+      "id": "targets",
+      "title": "Cibles principales des braquages",
+      "items": [
+        "\"Teckels\" Kortz Center Heist",
+        "\"A Cast of Characters\" Kortz Center Heist",
+        "\"Mi O Melee\" Kortz Center Heist"
       ]
     },
     {
       "id": "salvage",
       "title": "Casse : véhicules à voler",
       "items": [
-        "Vagner Super · Dewbauchee $1,535,000 The McTony Robbery",
-        "Gauntlet Hellfire Muscle · Bravado $745,000 The Duggan Robbery",
-        "Previon Coupes · Karin $1,490,000 The Cargo Robbery"
+        "Hermes Muscle · Albany Imani $535,000 The McTony Robbery",
+        "Stirling GT Sports Classics · Benefactor Removed Vehicle HSW Imani $975,000 The Podium Robbery",
+        "Corsita Sports · Lampadati $1,795,000 The Gangbanger Robbery"
       ]
     },
     {
       "id": "discounts",
       "title": "Promotions",
       "items": [
-        "Baller ST SUVs · Gallivanter −30% $890,000 $623,000",
-        "Chavos V6 Sedans · Dinka Imani −30% $1,420,000 $994,000",
-        "Cheetah Classic Sports Classics · Grotti −30% $865,000 $605,500",
-        "Ellie Muscle · Vapid −30% $565,000 $395,500",
-        "Neo Sports · Vysser Imani −30% $1,875,000 $1,312,500",
-        "Police Prison Bus Emergency · Vapid −30% $731,500 $512,050",
-        "Ratel Off-Road · Vapid Imani −30% $1,873,000 $1,311,100",
-        "Squaddie SUVs · Mammoth Removed Vehicle −30% $1,130,000 $791,000",
-        "Sultan Classic Sports · Karin −30% $1,718,000 $1,202,600"
+        "Cypher Sports · Übermacht Imani −30% $1,550,000 $1,085,000",
+        "Itali GTB Super · Progen −30% $1,189,000 $832,300",
+        "Penetrator Super · Ocelot −30% $880,000 $616,000",
+        "Raiden Sports · Coil Imani −30% $975,000 $682,500",
+        "Stinger GT Sports Classics · Grotti Removed Vehicle Imani −30% $875,000 $612,500",
+        "Surfer Custom Vans · BF −30% $590,000 $413,000",
+        "Turreted Limo Sedans · Benefactor −30% $1,650,000 $1,155,000",
+        "V-STR Sports · Albany Imani −30% $1,285,000 $899,500",
+        "Warrener HKR Sedans · Vulcar −30% $1,260,000 $882,000",
+        "Yosemite 1500 Off-Road · Declasse −30% $1,205,000 $843,500"
       ]
     },
     {
       "id": "podium",
       "title": "Voiture du podium (casino)",
       "items": [
-        "Caracara Off-Road · Vapid $1,775,000"
+        "Itali GTO Sports · Grotti Imani $1,965,000"
       ]
     },
     {
       "id": "prize",
       "title": "Prize Ride (LS Car Meet)",
       "items": [
-        "Comet S2 Cabrio Sports · Pfister Imani $1,797,000 Place Top 1 in an LS Car Meet Series race for 4 days in a row(Resets at 8pm EDT)"
+        "Clique Wagon Muscle · Vapid $1,205,000 Place Top 3 in the LS Car Meet Series for four days in a row:"
+      ]
+    },
+    {
+      "id": "gunvan",
+      "title": "Gun Van",
+      "items": [
+        "El Strickler −10% $695,000 $625,500 −30% · $479,550",
+        "Knife FREE",
+        "Tactical SMG −30% $325,000 $227,500",
+        "Compact EMP Launcher −10% $525,000 $472,500 −20% · $414,750",
+        "Compact Rifle −10% $14,650 $13,185 −20% · $11,573",
+        "MG −10% $13,500 $12,150 −20% · $10,665",
+        "Machete −10% $8,900 $8,010 −20% · $7,031",
+        "Proximity Mine −10% $1,000 $900 −20% · $790",
+        "Sticky Bombs −10% $600 $540 −20% · $474",
+        "Molotov Cocktail −10% $200 $180 −20% · $158",
+        "Super Light Armor −10% $100 $90 −20% · $79",
+        "Light Armor −10% $200 $180 −20% · $158"
       ]
     },
     {
@@ -71,5 +107,5 @@
       ]
     }
   ],
-  "fetchedAt": "2026-11-27T00:28:11.655Z"
+  "fetchedAt": "2026-12-04T07:21:58.746Z"
 }
