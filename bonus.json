@@ -2,110 +2,101 @@
   "version": 1,
   "source": "GTA Boss",
   "sourceUrl": "https://www.gtaboss.gg/gta-5-online/gta-online-weekly-updates",
-  "title": "GTA Online Weekly Update – December 3, 2026",
-  "start": "2026-12-02T21:15:40.332Z",
-  "end": "2026-12-09T21:15:40.332Z",
+  "title": "GTA Online Weekly Update – December 10, 2026",
+  "start": "2026-12-09T23:20:52.894Z",
+  "end": "2026-12-16T23:20:52.894Z",
   "sections": [
     {
       "id": "bonus",
       "title": "Bonus GTA$ et RP",
       "items": [
-        "3X Operation Paper Trail GTA$ & RP",
-        "3X Money Laundering Missions GTA$ & RP",
-        "2X All FIB Files GTA$ & RP",
-        "2X Hunting Pack (Remix) (Featured Series) GTA$ & RP",
-        "2X Community Combat Series GTA$ & RP"
+        "4X Junk Energy Skydives GTA$ & RP",
+        "3X Project Overthrow Missions GTA$ & RP",
+        "2X Air Freight Cargo Sell Missions GTA$ & RP",
+        "2X Flight School Lessons GTA$ & RP",
+        "2X LSA Operations GTA$ & RP",
+        "2X Stockpile GTA$ & RP",
+        "2X Community Race Series GTA$ & RP"
       ]
     },
     {
       "id": "challenge",
       "title": "Défi hebdomadaire",
       "items": [
-        "Complete five FIB Files to get GTA$100,000"
-      ]
-    },
-    {
-      "id": "targets",
-      "title": "Cibles principales des braquages",
-      "items": [
-        "\"Teckels\" Kortz Center Heist",
-        "\"A Cast of Characters\" Kortz Center Heist",
-        "\"Mi O Melee\" Kortz Center Heist"
+        "Complete one Project Overthrow Mission to receive GTA$100,000"
       ]
     },
     {
       "id": "salvage",
       "title": "Casse : véhicules à voler",
       "items": [
-        "Hermes Muscle · Albany Imani $535,000 The McTony Robbery",
-        "Stirling GT Sports Classics · Benefactor Removed Vehicle HSW Imani $975,000 The Podium Robbery",
-        "Corsita Sports · Lampadati $1,795,000 The Gangbanger Robbery"
+        "Brigham Muscle · Albany Imani $999,400 The Gangbanger Robbery",
+        "Gauntlet Hellfire Muscle · Bravado −30% $745,000 $521,500 The Cargo Ship Robbery",
+        "Neo Sports · Vysser Imani $1,875,000 The Duggan Robbery"
       ]
     },
     {
       "id": "discounts",
       "title": "Promotions",
       "items": [
-        "Cypher Sports · Übermacht Imani −30% $1,550,000 $1,085,000",
-        "Itali GTB Super · Progen −30% $1,189,000 $832,300",
-        "Penetrator Super · Ocelot −30% $880,000 $616,000",
-        "Raiden Sports · Coil Imani −30% $975,000 $682,500",
-        "Stinger GT Sports Classics · Grotti Removed Vehicle Imani −30% $875,000 $612,500",
-        "Surfer Custom Vans · BF −30% $590,000 $413,000",
-        "Turreted Limo Sedans · Benefactor −30% $1,650,000 $1,155,000",
-        "V-STR Sports · Albany Imani −30% $1,285,000 $899,500",
-        "Warrener HKR Sedans · Vulcar −30% $1,260,000 $882,000",
-        "Yosemite 1500 Off-Road · Declasse −30% $1,205,000 $843,500"
+        "Avenger Planes · Mammoth −40% $3,450,000 $2,070,000",
+        "Brawler Off-Road · Coil Imani −30% $715,000 $500,500",
+        "Casco Sports Classics · Lampadati −30% $904,400 $633,080",
+        "Cinquemila Sedans · Lampadati Imani −30% $1,144,000 $800,800",
+        "FR36 Coupes · Fathom Imani −30% $1,610,000 $1,127,000",
+        "GB200 Sports · Vapid −30% $940,000 $658,000",
+        "Gauntlet Hellfire Muscle · Bravado −30% $745,000 $521,500",
+        "Journey II Vans · Zirconium −30% $790,000 $553,000",
+        "RT3000 Sports · Dinka −30% $1,715,000 $1,200,500"
       ]
     },
     {
       "id": "podium",
       "title": "Voiture du podium (casino)",
       "items": [
-        "Itali GTO Sports · Grotti Imani $1,965,000"
+        "Tigon Super · Lampadati Imani $2,310,000"
       ]
     },
     {
       "id": "prize",
       "title": "Prize Ride (LS Car Meet)",
       "items": [
-        "Clique Wagon Muscle · Vapid $1,205,000 Place Top 3 in the LS Car Meet Series for four days in a row:"
+        "Z-Type Sports Classics · Truffade Removed Vehicle Imani $950,000 Place Top 5 in the LS Car Meet Series"
       ]
     },
     {
       "id": "gunvan",
       "title": "Gun Van",
       "items": [
-        "El Strickler −10% $695,000 $625,500 −30% · $479,550",
-        "Knife FREE",
-        "Tactical SMG −30% $325,000 $227,500",
-        "Compact EMP Launcher −10% $525,000 $472,500 −20% · $414,750",
-        "Compact Rifle −10% $14,650 $13,185 −20% · $11,573",
-        "MG −10% $13,500 $12,150 −20% · $10,665",
-        "Machete −10% $8,900 $8,010 −20% · $7,031",
-        "Proximity Mine −10% $1,000 $900 −20% · $790",
-        "Sticky Bombs −10% $600 $540 −20% · $474",
+        "Combat Shotgun −10% $295,000 $265,500 FREE",
+        "Micro SMG −10% $3,750 $3,375 FREE",
+        "Nightstick −10% $400 $360 FREE",
+        "Proximity Mine −10% $1,000 $900 FREE",
+        "Railgun −10% $730,000 $657,000 FREE",
+        "Rocket Launcher −10% $26,250 $23,625 FREE",
+        "Tear Gas −10% $150 $135 FREE",
         "Molotov Cocktail −10% $200 $180 −20% · $158",
-        "Super Light Armor −10% $100 $90 −20% · $79",
-        "Light Armor −10% $200 $180 −20% · $158"
+        "Battle Rifle – 30% off"
       ]
     },
     {
       "id": "gtaplus",
       "title": "Avantages GTA+",
       "items": [
-        "Itali RSX Free",
-        "Warehouses & Vehicle Warehouses 60% off",
-        "Body Armor & Ammo 75% off",
-        "Import/Export Sell Missions 2X GTA$ & RP",
-        "Staff Sourced Special Cargo 2X Speed",
-        "Contact Missions 2X GTA$ & RP",
-        "White Prismatic Pearl Chameleon Paint & Wheel Paint Vehicle Paint",
-        "Pop Art Revere Collar",
-        "Sod Off Painting",
-        "Blagueurs Baseball Bat & Snakeskin Knife Weapon Finishes"
+        "LRC GT Terroil livery Free",
+        "Kuruma (Armored) Claim at The Vinewood Car Club Free",
+        "Eclipse Towers Penthouse Suite 3 Free",
+        "Agency 50% off",
+        "Security Contracts 2X GTA$ & RP",
+        "Payphone Hits 3X GTA$ & RP",
+        "Freemode Challenges & Events 4X GTA$ & RP",
+        "Turquoise/Red Flip Chameleon Paints & Anodized Blue Pearl Chameleon Wheel Paint Vehicle Paint",
+        "Blue Camo Yeti Bomber & Cuffed Sweats Clothing",
+        "The Red-Nosed Costume Clothing",
+        "The Nutcracker Costume Clothing",
+        "Weapons in the Gun Van"
       ]
     }
   ],
-  "fetchedAt": "2026-12-04T07:21:58.746Z"
+  "fetchedAt": "2026-12-11T04:34:23.970Z"
 }
